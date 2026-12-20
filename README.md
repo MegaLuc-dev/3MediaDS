@@ -1,5 +1,5 @@
 # 3MediaDS
-
+### Este proyecto ha sido creado con la asistencia de IA.
 Reproductor multimedia dedicado de código abierto (licencia MIT) para **New Nintendo 3DS**, escrito en C/C++ con **devkitPro** (`devkitARM`, `libctru`, `citro2d`, `citro3d`).
 
 El objetivo del proyecto es combinar una estética inspirada en reproductores MP3/MP4 de los años 2000 en doble pantalla (`400x240` superior, `320x240` táctil inferior) con:
@@ -11,7 +11,7 @@ El objetivo del proyecto es combinar una estética inspirada en reproductores MP
 - Modo bolsillo con tapa cerrada (`aptSetSleepAllowed` + `GSPLCD`).
 - Remapeo de `L`, `R`, `ZL` y `ZR` con pulsación corta y larga.
 
-> **Estado actual:** Fase 0 — estructura base del repositorio y esqueleto mínimo verificable.
+> **Estado actual:** Fase Alpha - Música local y compatibilidad con servidores Subsonic.
 
 ## Requisitos
 
