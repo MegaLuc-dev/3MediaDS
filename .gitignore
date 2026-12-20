@@ -1,0 +1,72 @@
+# =============================================================================
+# 3MediaDS - .gitignore estricto (código abierto / New Nintendo 3DS)
+# =============================================================================
+
+# --- Artefactos de compilación y devkitPro ---
+build/
+*.3dsx
+*.cia
+*.elf
+*.cxi
+*.cci
+*.3ds
+*.smdh
+*.bnr
+*.icn
+*.t3x
+*.shbin
+*.shbin.h
+*.o
+*.d
+*.map
+*.lst
+
+# --- Secretos y configuración personal ---
+config.json
+navidrome.json
+.env
+.env.*
+*.local.json
+
+# --- Archivos propietarios o volcados de consola ---
+dspfirm.cdc
+boot9.bin
+aeskeydb.bin
+seeddb.bin
+*.tik
+*.cert
+
+# --- Multimedia de prueba y carpetas de SD/emulador ---
+sdmc/
+test_media/
+*.flac
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.opus
+*.mp4
+*.mkv
+*.avi
+*.jpg
+*.jpeg
+
+# --- Archivos de sistema operativo y editores ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+
+# --- Assets propios de UI permitidos explícitamente ---
+!gfx/
+!gfx/*.png
+!gfx/**/*.png
+!gfx/*.t3s
+!gfx/**/*.t3s
+!meta/
+!meta/*.png
+!meta/**/*.png
+!meta/*.wav
+!meta/**/*.wav

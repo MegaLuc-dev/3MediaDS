@@ -1,0 +1,37 @@
+{
+  "theme": "blue",
+  "music_dir": "sdmc:/Music",
+  "navidrome": {
+    "server_url": "",
+    "username": "",
+    "password_or_token": "",
+    "prefer_raw_flac": true,
+    "fallback_transcode_format": "mp3",
+    "max_bitrate": 320,
+    "allow_insecure_tls": false
+  },
+  "controls": {
+    "long_press_ms": 450,
+    "L": {
+      "short_press": "prev_track",
+      "long_press": "seek_back_10s"
+    },
+    "R": {
+      "short_press": "next_track",
+      "long_press": "seek_forward_10s"
+    },
+    "ZL": {
+      "short_press": "toggle_play_pause",
+      "long_press": "toggle_pocket_mode"
+    },
+    "ZR": {
+      "short_press": "toggle_favorite",
+      "long_press": "cycle_repeat"
+    }
+  },
+  "pocket_mode": {
+    "allow_lid_closed_audio": true,
+    "hold_enabled_by_default": true,
+    "pause_sleep_timeout_sec": 120
+  }
+}
